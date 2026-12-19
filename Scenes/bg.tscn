@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://0ju04i6vonsp"]
+
+[ext_resource type="Texture2D" uid="uid://ctsw3bl3ao2of" path="res://Background/plx-1.png" id="1_36ycx"]
+[ext_resource type="Texture2D" uid="uid://bfl21xmbf2idw" path="res://Background/plx-2.png" id="2_plmvg"]
+[ext_resource type="Texture2D" uid="uid://vccuxumiq5pv" path="res://Background/plx-3.png" id="3_7sudn"]
+[ext_resource type="Texture2D" uid="uid://duuawhpayqqe5" path="res://Background/plx-4.png" id="4_b16yh"]
+[ext_resource type="Texture2D" uid="uid://dug6sbbgsyik3" path="res://Background/plx-5.png" id="5_twoho"]
+
+[node name="Bg" type="ParallaxBackground" unique_id=171567200]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=849236135]
+scale = Vector2(2.9999998, 2.9999995)
+texture = ExtResource("1_36ycx")
+centered = false
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="." unique_id=187755405]
+motion_scale = Vector2(0.6, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer" unique_id=1605289423]
+scale = Vector2(2.9999998, 3)
+texture = ExtResource("2_plmvg")
+centered = false
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="." unique_id=1345104968]
+motion_scale = Vector2(0.7, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer2" unique_id=2055018179]
+scale = Vector2(2.9999998, 3)
+texture = ExtResource("3_7sudn")
+centered = false
+
+[node name="ParallaxLayer3" type="ParallaxLayer" parent="." unique_id=1297767522]
+motion_scale = Vector2(0.8, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer3" unique_id=1513120729]
+scale = Vector2(2.9999998, 3)
+texture = ExtResource("4_b16yh")
+centered = false
+
+[node name="ParallaxLayer4" type="ParallaxLayer" parent="." unique_id=1751934505]
+motion_scale = Vector2(0.9, 1)
+motion_mirroring = Vector2(1152, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ParallaxLayer4" unique_id=1234226579]
+scale = Vector2(2.9999998, 3)
+texture = ExtResource("5_twoho")
+centered = false

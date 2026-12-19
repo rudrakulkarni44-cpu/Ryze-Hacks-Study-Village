@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://cd5yuqbryya5h"]
+
+[ext_resource type="Script" uid="uid://dqkasdxvyumkq" path="res://Scripts/world_timer.gd" id="1_f1ur6"]
+[ext_resource type="Resource" uid="uid://buo784hgrb7e0" path="res://Break_dialogue.dialogue" id="2_8pcxx"]
+[ext_resource type="PackedScene" uid="uid://cl5vsn63qnsr4" path="res://digit_plate_1.tscn" id="2_wuymr"]
+[ext_resource type="FontFile" uid="uid://cgffwbt7y8m48" path="res://Art2/BoldPixels.ttf" id="3_mxu0p"]
+
+[node name="WorldTimer" type="CanvasLayer" unique_id=399491910]
+layer = 0
+script = ExtResource("1_f1ur6")
+break_finished_dialogue = ExtResource("2_8pcxx")
+
+[node name="Backdrop" type="ColorRect" parent="." unique_id=657101775]
+process_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.29586652, 0.2958665, 0.2958665, 1)
+metadata/_edit_use_anchors_ = true
+
+[node name="CenterContainer" type="CenterContainer" parent="Backdrop" unique_id=6690440]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -339.0
+offset_bottom = 88.0
+grow_horizontal = 0
+metadata/_edit_use_anchors_ = true
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Backdrop/CenterContainer" unique_id=1102029084]
+layout_mode = 2
+theme_override_constants/separation = 16
+alignment = 1
+
+[node name="ClockRow" type="HBoxContainer" parent="Backdrop/CenterContainer/VBoxContainer" unique_id=823489108]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="MinTens" parent="Backdrop/CenterContainer/VBoxContainer/ClockRow" unique_id=890276458 instance=ExtResource("2_wuymr")]
+layout_mode = 2
+
+[node name="MinUnits" parent="Backdrop/CenterContainer/VBoxContainer/ClockRow" unique_id=487274058 instance=ExtResource("2_wuymr")]
+layout_mode = 2
+
+[node name="ColonLabel" type="Label" parent="Backdrop/CenterContainer/VBoxContainer/ClockRow" unique_id=539966658]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_fonts/font = ExtResource("3_mxu0p")
+theme_override_font_sizes/font_size = 55
+text = ":"
+vertical_alignment = 1
+
+[node name="SecTens" parent="Backdrop/CenterContainer/VBoxContainer/ClockRow" unique_id=134197671 instance=ExtResource("2_wuymr")]
+layout_mode = 2
+
+[node name="SecUnits" parent="Backdrop/CenterContainer/VBoxContainer/ClockRow" unique_id=671595260 instance=ExtResource("2_wuymr")]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="Backdrop/CenterContainer/VBoxContainer" unique_id=1291540077]
+visible = false
+layout_mode = 2

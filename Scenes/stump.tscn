@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://dtsoaq3owij77"]
+
+[ext_resource type="Texture2D" uid="uid://nqupcb0w7st0" path="res://Background/stump.png" id="1_tdylo"]
+
+[node name="Stump" type="Area2D" unique_id=1012610386]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1607780450]
+scale = Vector2(4, 4)
+texture = ExtResource("1_tdylo")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1369836033]
+position = Vector2(-3, 2)
+scale = Vector2(4, 4)
+polygon = PackedVector2Array(13.25, -14.5, 8, -13, -2, -3.5, -9.25, -6.75, -18, 8.5, -20, 14, 20.5, 13.75, 19.25, 5, 15.25, 2.25)

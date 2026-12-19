@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://buo784hgrb7e0"
+path="res://.godot/imported/Break_dialogue.dialogue-40ae5f771ffe43b98e20557313cc1245.tres"
+
+[deps]
+
+source_file="res://Break_dialogue.dialogue"
+dest_files=["res://.godot/imported/Break_dialogue.dialogue-40ae5f771ffe43b98e20557313cc1245.tres"]
+
+[params]
+
+defaults=true

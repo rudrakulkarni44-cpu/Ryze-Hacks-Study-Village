@@ -1,0 +1,28 @@
+~ fish
+Where do you want to go?
+- Enter fishy tap pond => go_library
+- Stay here => END
+
+~ go_library
+do BreakState.teleport_to("res://Scenes/Spawner.tscn")
+=> END
+
+
+~ JungleRun
+Where do you want to go?
+- Enter JungleRun => go_jungle_run
+- Stay here => END
+
+~ go_jungle_run
+do BreakState.teleport_to("res://Main.tscn")
+=> END
+
+
+~ WorgleIsland
+Where do you want to go?
+- Enter WorgleIsland => go_island
+- Stay here => END
+
+~ go_island
+do BreakState.teleport_to("res://Scenes/wordle.tscn")
+=> END

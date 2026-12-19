@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dj06sopdfhtoy"]
+
+[ext_resource type="Script" uid="uid://3d235ueawugp" path="res://main.gd" id="1_cm0pq"]
+[ext_resource type="PackedScene" uid="uid://0ju04i6vonsp" path="res://Scenes/bg.tscn" id="1_r0du0"]
+[ext_resource type="PackedScene" uid="uid://2v68igublaxp" path="res://character.tscn" id="2_cm0pq"]
+[ext_resource type="PackedScene" uid="uid://b1kgqiuhlmldx" path="res://ground.tscn" id="3_fos0i"]
+[ext_resource type="PackedScene" uid="uid://f8828so6h8ig" path="res://hud.tscn" id="5_fos0i"]
+
+[node name="Node" type="Node" unique_id=2052073201]
+script = ExtResource("1_cm0pq")
+
+[node name="Bg" parent="." unique_id=171567200 instance=ExtResource("1_r0du0")]
+
+[node name="Ground" parent="." unique_id=349479439 instance=ExtResource("3_fos0i")]
+
+[node name="Character" parent="." unique_id=1243938975 instance=ExtResource("2_cm0pq")]
+position = Vector2(125, 478)
+scale = Vector2(5, 5)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1648329854]
+position = Vector2(576, 324)
+
+[node name="hud" parent="." unique_id=78152349 instance=ExtResource("5_fos0i")]

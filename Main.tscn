@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://dj06sopdfhtoy"]
+
+[ext_resource type="Script" uid="uid://3d235ueawugp" path="res://main.gd" id="1_cm0pq"]
+[ext_resource type="PackedScene" uid="uid://0ju04i6vonsp" path="res://Scenes/bg.tscn" id="1_r0du0"]
+[ext_resource type="PackedScene" uid="uid://2v68igublaxp" path="res://character.tscn" id="2_cm0pq"]
+[ext_resource type="PackedScene" uid="uid://s21d4mcfk4su" path="res://Scenes/Spawn.tscn" id="2_lgr22"]
+[ext_resource type="PackedScene" uid="uid://b1kgqiuhlmldx" path="res://ground.tscn" id="3_fos0i"]
+[ext_resource type="PackedScene" uid="uid://f8828so6h8ig" path="res://hud.tscn" id="5_fos0i"]
+[ext_resource type="AudioStream" uid="uid://bfsfbf48kkbxi" path="res://Audio/jungle.mp3" id="6_3dxm6"]
+[ext_resource type="PackedScene" uid="uid://bygx20xb2rxu" path="res://canvas_layer.tscn" id="8_trn2v"]
+
+[node name="Node" type="Node" unique_id=2052073201 node_paths=PackedStringArray("menu_layer", "prompt_label", "prompt_layer")]
+script = ExtResource("1_cm0pq")
+spawn_scene = ExtResource("2_lgr22")
+menu_layer = NodePath("hud")
+prompt_label = NodePath("hud/HighLabel2")
+prompt_layer = NodePath("hud")
+
+[node name="Bg" parent="." unique_id=171567200 instance=ExtResource("1_r0du0")]
+
+[node name="Ground" parent="." unique_id=349479439 instance=ExtResource("3_fos0i")]
+
+[node name="Character" parent="." unique_id=1243938975 instance=ExtResource("2_cm0pq")]
+position = Vector2(125, 478)
+scale = Vector2(5, 5)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1648329854]
+position = Vector2(576, 324)
+
+[node name="hud" parent="." unique_id=78152349 instance=ExtResource("5_fos0i")]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=292799623]
+stream = ExtResource("6_3dxm6")
+volume_db = -18.325
+autoplay = true
+
+[node name="global_menu" parent="." unique_id=1705072463 instance=ExtResource("8_trn2v")]
+
+[editable path="hud"]

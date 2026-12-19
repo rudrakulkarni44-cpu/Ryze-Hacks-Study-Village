@@ -1,0 +1,33 @@
+~ start
+Nathan: [[Hi|Hello|Howdy]], this is some dialogue.
+Nathan: Here are some choices.
+- First one
+	Nathan: You picked the first one.
+- Second one
+	Nathan: You picked the second one.
+- Start again => start
+- End the conversation => END
+Nathan: For more information see the online documentation.
+=> END
+
+
+
+~ start_break
+Study session complete! Ready for your break?
+- Start break => start_world_timer
+
+~ start_world_timer
+do get_tree().current_scene.start_world_timer()
+=> END
+
+
+
+~ break_ended
+Nathan: Break time is up! Start a new study session?
+- Start study session => start_study_timer
+- Take another break => start_world_timer
+
+
+~ start_study_timer
+do get_tree().change_scene_to_file("res://Scenes/study_lock.tscn")
+=> END

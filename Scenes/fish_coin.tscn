@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://dbbj2etsvkbgd"]
+
+[ext_resource type="Texture2D" uid="uid://dths5f5nkafw0" path="res://Art/fish_coin.png" id="1_1gnjc"]
+[ext_resource type="Script" uid="uid://cpgpg17vv4kpw" path="res://Scripts/clicks.gd" id="1_vhlyu"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_a126p"]
+radius = 16.336735
+
+[node name="FishCoin" type="Node2D" unique_id=436271841]
+script = ExtResource("1_vhlyu")
+
+[node name="FishCoin" type="Sprite2D" parent="." unique_id=1311297082]
+scale = Vector2(3, 3)
+texture = ExtResource("1_1gnjc")
+
+[node name="Area2D" type="Area2D" parent="FishCoin" unique_id=395349717]
+process_mode = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="FishCoin/Area2D" unique_id=487360841]
+shape = SubResource("CircleShape2D_a126p")
+
+[connection signal="input_event" from="FishCoin/Area2D" to="." method="_on_area_2d_input_event"]

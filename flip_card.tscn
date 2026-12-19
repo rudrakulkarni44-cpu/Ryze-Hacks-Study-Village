@@ -1,0 +1,4 @@
+[gd_scene format=3 uid="uid://d2ucg4aryysoq"]
+
+[node name="FlipCard" type="Node2D" unique_id=927305303]
+process_mode = 3

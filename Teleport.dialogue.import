@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://ddr5u2bm6cva"
+path="res://.godot/imported/Teleport.dialogue-119bd2ccf0611ecb9d84b0dc5ccd28f2.tres"
+
+[deps]
+
+source_file="res://Teleport.dialogue"
+dest_files=["res://.godot/imported/Teleport.dialogue-119bd2ccf0611ecb9d84b0dc5ccd28f2.tres"]
+
+[params]
+
+defaults=true

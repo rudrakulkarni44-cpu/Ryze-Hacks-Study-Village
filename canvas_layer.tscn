@@ -1,0 +1,112 @@
+[gd_scene format=3 uid="uid://bygx20xb2rxu"]
+
+[ext_resource type="Script" uid="uid://bvbe3fpkkrnw6" path="res://Pausemenu.gd" id="1_mx0kw"]
+[ext_resource type="Texture2D" uid="uid://cxdtk6uh4bsgn" path="res://Art2/UI_Flat_FrameSlot03a.png" id="1_tg4cr"]
+[ext_resource type="Texture2D" uid="uid://cnoewodwyhxss" path="res://Art/responce2.png" id="2_0qrqu"]
+[ext_resource type="Script" uid="uid://brclpc4navqbx" path="res://Audio.gd" id="2_37rai"]
+[ext_resource type="FontFile" uid="uid://cgffwbt7y8m48" path="res://Art2/BoldPixels.ttf" id="2_mx0kw"]
+[ext_resource type="Texture2D" uid="uid://0ehw7swem50o" path="res://Art/Study Village (3000 x 2000 px) (3).png" id="6_w4oxd"]
+[ext_resource type="Script" uid="uid://cwmea7m0b3ap1" path="res://Scripts/buttons.gd" id="7_robvp"]
+[ext_resource type="Theme" uid="uid://codhvlws2x4mp" path="res://defualt2.tres" id="8_86mtp"]
+[ext_resource type="FontFile" uid="uid://cmqw3c4vll3b0" path="res://Art/m5x7 (1).ttf" id="9_lrj6d"]
+[ext_resource type="Texture2D" uid="uid://pqs7qw8sp3gw" path="res://Art2/UI_Flat_Bar01a.png" id="10_fkxa7"]
+[ext_resource type="Script" uid="uid://dyq4iosin1pls" path="res://Close.gd" id="12_as1ww"]
+[ext_resource type="Script" uid="uid://dr3pbik4lu28m" path="res://Back2.gd" id="14_robvp"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_w7uaa"]
+texture = ExtResource("1_tg4cr")
+texture_margin_left = 0.6303938
+texture_margin_top = 0.45846823
+texture_margin_right = 0.5034325
+texture_margin_bottom = 0.6303938
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_trn2v"]
+texture = ExtResource("2_0qrqu")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5cw7b"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fsbdh"]
+content_margin_bottom = 22.0
+texture = ExtResource("6_w4oxd")
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_as1ww"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_t1ebt"]
+texture = ExtResource("10_fkxa7")
+region_rect = Rect2(0.4693737, 0.47568417, 31.00392, 6.991641)
+
+[node name="global_menu" type="CanvasLayer" unique_id=1705072463]
+process_mode = 3
+process_priority = 6
+layer = 300
+script = ExtResource("1_mx0kw")
+
+[node name="PanelContainer" type="PanelContainer" parent="." unique_id=78657399]
+process_mode = 3
+offset_left = 385.0
+offset_top = 147.0
+offset_right = 757.0
+offset_bottom = 486.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_w7uaa")
+
+[node name="LineEdit" type="LineEdit" parent="." unique_id=2068595757]
+process_mode = 3
+offset_left = 426.0
+offset_top = 234.0
+offset_right = 565.0
+offset_bottom = 290.0
+offset_transform_enabled = true
+offset_transform_position = Vector2(-10, 0)
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("2_mx0kw")
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxTexture_trn2v")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_5cw7b")
+script = ExtResource("2_37rai")
+
+[node name="LineEdit3" type="LineEdit" parent="." unique_id=1891638963]
+offset_left = 578.0
+offset_top = 221.0
+offset_right = 721.0
+offset_bottom = 332.0
+offset_transform_enabled = true
+theme_override_colors/font_uneditable_color = Color(1, 1, 0.7882353, 1)
+theme_override_fonts/font = ExtResource("2_mx0kw")
+theme_override_font_sizes/font_size = 23
+theme_override_styles/normal = SubResource("StyleBoxTexture_fsbdh")
+theme_override_styles/read_only = SubResource("StyleBoxTexture_fsbdh")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_as1ww")
+text = "Game Volume"
+alignment = 1
+editable = false
+
+[node name="Buttons" type="Node2D" parent="." unique_id=1291120109]
+script = ExtResource("7_robvp")
+
+[node name="Button5" type="Button" parent="Buttons" unique_id=1710950071]
+offset_left = 462.0
+offset_top = 347.0
+offset_right = 679.0
+offset_bottom = 393.0
+theme = ExtResource("8_86mtp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("9_lrj6d")
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxTexture_t1ebt")
+text = "Quit"
+script = ExtResource("14_robvp")
+metadata/_edit_use_anchors_ = true
+
+[node name="Button6" type="Button" parent="Buttons" unique_id=1208027246]
+offset_left = 461.0
+offset_top = 410.0
+offset_right = 678.0
+offset_bottom = 456.0
+theme = ExtResource("8_86mtp")
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_fonts/font = ExtResource("9_lrj6d")
+theme_override_font_sizes/font_size = 33
+theme_override_styles/normal = SubResource("StyleBoxTexture_t1ebt")
+text = "Back"
+script = ExtResource("12_as1ww")
+metadata/_edit_use_anchors_ = true

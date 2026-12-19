@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://dpctfodi1ubo7"]
+
+[ext_resource type="PackedScene" uid="uid://dbbj2etsvkbgd" path="res://Scenes/fish_coin.tscn" id="1_5pedv"]
+[ext_resource type="Texture2D" uid="uid://ch2no0oyr2aeu" path="res://Art/timer_sheet.png" id="2_ldcj4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5pedv"]
+atlas = ExtResource("2_ldcj4")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_audhu"]
+atlas = ExtResource("2_ldcj4")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ldcj4"]
+atlas = ExtResource("2_ldcj4")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_13sch"]
+atlas = ExtResource("2_ldcj4")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nwb6q"]
+atlas = ExtResource("2_ldcj4")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_w7uaa"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5pedv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_audhu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ldcj4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_13sch")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nwb6q")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=969762486]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=310721889]
+process_mode = 3
+process_priority = 14
+light_mask = 1023
+visibility_layer = 1023
+position = Vector2(-3, 0)
+scale = Vector2(6, 6)
+sprite_frames = SubResource("SpriteFrames_w7uaa")
+frame_progress = 0.3302706
+
+[node name="FishCoin" parent="." unique_id=436271841 instance=ExtResource("1_5pedv")]
+scale = Vector2(0.7, 0.7)

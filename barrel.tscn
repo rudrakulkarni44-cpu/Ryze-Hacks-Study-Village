@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cx1qmp6xqjqr5"]
+
+[ext_resource type="Texture2D" uid="uid://bbj48tyo7ili7" path="res://Background/barrel.png" id="1_n8un1"]
+
+[node name="Barrel" type="Area2D" unique_id=443601071]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=761323582]
+scale = Vector2(4, 4)
+texture = ExtResource("1_n8un1")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=690037626]
+scale = Vector2(4, 4)
+polygon = PackedVector2Array(-13.25, -13, -13.5, 13, 13.5, 13, 13.5, -13)
